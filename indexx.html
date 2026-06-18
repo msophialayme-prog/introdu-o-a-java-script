@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="indexx.css">
+</head>
+<body>
+   <body>
+    
+    <div class="container"> 
+        <h1>Tela de cadastro</h1>
+   <form>
+    <input id="nome" type="text" placeholder="Digite seu nome">
+    <br>
+    <input id="email" type="email" placeholder="Digite seu email">
+    <br>
+    <input id="senha" type="password" placeholder="Digite sua senha" required>
+    <br>
+    <button type="button" onclick="cadastrar()">
+        cadastrar
+    </button>
+    <p id = "resposta"></p>
+    
+</form>
+    </div>
+</body>
+
+<script>
+    let nome = document.getElementById("nome").value;
+    let Email = document.getElementById("email").value;
+    let senha = document.getElementById("senha").value;
+    let resposta = document.getElementById("resposta").value;
+
+    if (nome.value == '' || email.value == '' || senha.value == '') {
+            alert('Preencha todos os campos')
+        }
+        else if (senha.value.length < 6) {
+            alert('Senha muito curta')
+        }
+        else {
+            alert('Cadastro realizado com sucesso')
+        }
+
+
+
+
+</script>
+</body>
+</html>
