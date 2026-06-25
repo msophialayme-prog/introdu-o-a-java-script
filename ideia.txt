@@ -1,0 +1,8 @@
+Projeto landing page
+-Conceito
+-Baner mostrando algo
+-Seção (header) boas vindas
+-Fabricante: lenovo
+-As informações
+-nave menu: produto,home,sobre nós
+footer (roda pé)
